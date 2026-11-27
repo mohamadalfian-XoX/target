@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Olahraga">
+  <rect width="640" height="400" fill="#EEF2FF"/>
+  <circle cx="320" cy="200" r="150" fill="#E0E7FF"/>
+  <rect x="235" y="192" width="170" height="16" rx="8" fill="#818CF8"/>
+  <rect x="250" y="140" width="30" height="120" rx="10" fill="#6366F1"/>
+  <rect x="360" y="140" width="30" height="120" rx="10" fill="#6366F1"/>
+  <rect x="205" y="160" width="30" height="80" rx="10" fill="#A5B4FC"/>
+  <rect x="405" y="160" width="30" height="80" rx="10" fill="#A5B4FC"/>
+</svg>

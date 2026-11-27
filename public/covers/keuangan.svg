@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Keuangan">
+  <rect width="640" height="400" fill="#EEF2FF"/>
+  <circle cx="320" cy="200" r="150" fill="#E0E7FF"/>
+  <rect x="200" y="230" width="50" height="60" rx="8" fill="#C7D2FE"/>
+  <rect x="270" y="200" width="50" height="90" rx="8" fill="#A5B4FC"/>
+  <rect x="340" y="165" width="50" height="125" rx="8" fill="#818CF8"/>
+  <rect x="410" y="120" width="50" height="170" rx="8" fill="#6366F1"/>
+  <rect x="180" y="294" width="300" height="6" rx="3" fill="#4F46E5"/>
+  <circle cx="230" cy="140" r="34" fill="#6366F1"/>
+  <circle cx="230" cy="140" r="22" fill="#818CF8"/>
+</svg>

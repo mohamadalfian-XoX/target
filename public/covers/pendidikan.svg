@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Pendidikan">
+  <rect width="640" height="400" fill="#F1F5F9"/>
+  <circle cx="320" cy="200" r="150" fill="#E2E8F0"/>
+  <path d="M170 135 L320 155 L470 135 L470 280 L320 300 L170 280 Z" fill="#6366F1"/>
+  <path d="M185 148 L312 166 L312 285 L185 268 Z" fill="#FFFFFF"/>
+  <path d="M328 166 L455 148 L455 268 L328 285 Z" fill="#FFFFFF"/>
+  <rect x="205" y="192" width="86" height="8" rx="4" fill="#C7D2FE"/>
+  <rect x="205" y="214" width="70" height="8" rx="4" fill="#C7D2FE"/>
+  <rect x="205" y="236" width="80" height="8" rx="4" fill="#C7D2FE"/>
+  <rect x="349" y="192" width="86" height="8" rx="4" fill="#C7D2FE"/>
+  <rect x="349" y="214" width="70" height="8" rx="4" fill="#C7D2FE"/>
+  <rect x="349" y="236" width="80" height="8" rx="4" fill="#C7D2FE"/>
+</svg>

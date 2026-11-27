@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Jadwal belajar">
+  <rect width="400" height="300" fill="#F1F5F9"/>
+  <circle cx="200" cy="150" r="110" fill="#E2E8F0"/>
+  <rect x="120" y="70" width="160" height="160" rx="16" fill="#FFFFFF"/>
+  <rect x="120" y="70" width="160" height="38" rx="16" fill="#6366F1"/>
+  <rect x="120" y="92" width="160" height="16" fill="#6366F1"/>
+  <rect x="148" y="128" width="14" height="14" rx="4" fill="#818CF8"/>
+  <rect x="172" y="131" width="80" height="8" rx="4" fill="#C7D2FE"/>
+  <rect x="148" y="156" width="14" height="14" rx="4" fill="#818CF8"/>
+  <rect x="172" y="159" width="64" height="8" rx="4" fill="#C7D2FE"/>
+  <rect x="148" y="184" width="14" height="14" rx="4" fill="#818CF8"/>
+  <rect x="172" y="187" width="72" height="8" rx="4" fill="#C7D2FE"/>
+</svg>

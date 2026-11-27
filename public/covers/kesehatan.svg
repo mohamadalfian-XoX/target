@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Kesehatan">
+  <rect width="640" height="400" fill="#EEF2FF"/>
+  <circle cx="320" cy="200" r="150" fill="#E0E7FF"/>
+  <path d="M320 292 C228 232 198 182 233 150 C264 124 305 140 320 168 C335 140 376 124 407 150 C442 182 412 232 320 292 Z" fill="#6366F1"/>
+  <polyline points="244,206 286,206 304,170 332,244 350,206 396,206" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

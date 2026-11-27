@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Target 2027">
+  <rect width="640" height="400" fill="#EEF2FF"/>
+  <circle cx="320" cy="200" r="150" fill="#E0E7FF"/>
+  <circle cx="300" cy="215" r="100" fill="#C7D2FE"/>
+  <circle cx="300" cy="215" r="72" fill="#FFFFFF"/>
+  <circle cx="300" cy="215" r="46" fill="#818CF8"/>
+  <circle cx="300" cy="215" r="20" fill="#4F46E5"/>
+  <line x1="300" y1="215" x2="430" y2="98" stroke="#312E81" stroke-width="8" stroke-linecap="round"/>
+  <path d="M430 98 L460 94 L456 124 Z" fill="#312E81"/>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Pengembangan Diri">
+  <rect width="640" height="400" fill="#F1F5F9"/>
+  <circle cx="320" cy="200" r="150" fill="#E2E8F0"/>
+  <rect x="268" y="296" width="104" height="16" rx="8" fill="#A5B4FC"/>
+  <path d="M320 300 C320 262 320 222 322 182" fill="none" stroke="#6366F1" stroke-width="10" stroke-linecap="round"/>
+  <path d="M320 218 C270 218 240 188 235 150 C280 150 315 176 320 218 Z" fill="#818CF8"/>
+  <path d="M322 186 C330 140 365 115 415 112 C415 160 380 190 322 186 Z" fill="#6366F1"/>
+</svg>

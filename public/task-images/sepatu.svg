@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Sepatu lari">
+  <rect width="400" height="300" fill="#EEF2FF"/>
+  <circle cx="200" cy="150" r="110" fill="#E0E7FF"/>
+  <g transform="translate(0,-42)"><path d="M85 195 C85 165 112 145 142 154 L190 168 C214 175 242 154 268 164 C308 178 326 192 326 214 L326 226 L85 226 Z" fill="#6366F1"/>
+  <rect x="80" y="226" width="252" height="22" rx="11" fill="#A5B4FC"/>
+  <rect x="150" y="172" width="34" height="8" rx="4" fill="#FFFFFF"/>
+  <rect x="190" y="182" width="34" height="8" rx="4" fill="#FFFFFF"/></g>
+</svg>
